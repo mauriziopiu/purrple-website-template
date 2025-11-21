@@ -1,0 +1,96 @@
+/* Global Stuff */
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+@font-face {
+	font-family: BoldPixels;
+	font-style: normal;
+	src: url('$lib/assets/fonts/BoldPixels.otf'); /* IE9 Compat Modes */
+	src:
+		local(''),
+		url('$lib/assets/fonts/BoldPixels.otf') format('opentype'),
+		url('$lib/assets/fonts/BoldPixels.ttf') format('truetype');
+}
+@font-face {
+	font-family: ComicMono;
+	font-style: normal;
+	src: url('$lib/assets/fonts/ComicMono.ttf'); /* IE9 Compat Modes */
+	src:
+		local(''),
+		url('$lib/assets/fonts/ComicMono.ttf') format('truetype');
+}
+
+@font-face {
+	font-family: ComicMonoBold;
+	font-style: normal;
+	src: url('$lib/assets/fonts/ComicMono-Bold.ttf'); /* IE9 Compat Modes */
+	src:
+		local(''),
+		url('$lib/assets/fonts/ComicMono-Bold.ttf') format('truetype');
+}
+
+:root {
+	--color-white: hsl(0, 0%, 90%);
+	--color-grey-bright: hsl(0, 0%, 75%);
+	--color-grey-medium: hsl(0, 0%, 50%);
+	--color-grey-dark: hsl(0, 0%, 25%);
+	--color-black: hsl(0, 0%, 10%);
+
+	--color-mono-bright: var(--color-grey-bright);
+	--color-mono-bright-st: hsla(0, 0%, 75%, 0.5);
+	--color-mono-bright-80: hsla(0, 0%, 75%, 0.8);
+
+	--color-mono-medium: var(--color-grey-medium);
+	--color-mono-dark: var(--color-grey-dark);
+	--color-mono-dark-st: hsla(0, 0%, 25%, 0.5);
+	--color-mono-darker: hsl(0, 0%, 15%);
+
+	--color-purple-medium: hsl(272, 60%, 40%);
+	--color-purple-medium-st: hsla(272, 60%, 40%, 0.5);
+
+	--bg-img: url('$lib/assets/marble_1080.jpg');
+}
+
+/* Typography Defaults */
+
+h1 {
+	font-family: BoldPixels, sans-serif;
+	font-size: 4rem;
+}
+
+h2,
+h3,
+h4 {
+	font-family: 'Bricolage Grotesque', sans-serif;
+	font-optical-sizing: auto;
+	font-weight: 600;
+	font-style: bold;
+	font-variation-settings: 'wdth' 100;
+	color: var(--color-mono-dark);
+}
+
+p,
+ul,
+ol,
+li,
+a,
+label {
+	font-family: Lora, sans-serif;
+	color: var(--color-mono-dark);
+}
+
+:global(.bricolage-grotesque-regular) {
+	font-family: 'Bricolage Grotesque', sans-serif;
+	font-optical-sizing: auto;
+	font-weight: normal;
+	font-style: normal;
+	font-variation-settings: 'wdth' 100;
+}
+
+/* Layout Defaults */
+html {
+	background-image: var(--bg-img);
+	background-repeat: repeat;
+}
+
+body {
+	margin: 0;
+}
