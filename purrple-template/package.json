@@ -5,9 +5,10 @@
 	"type": "module",
 	"scripts": {
 		"dev": "vite dev",
-		"build": "vite build",
-		"build:deploy": "npm run build && node deploy.js",
-		"deploy": "node deploy.js",
+		"generate:rss": "node scripts/generate-rss.js",
+		"build": "npm run generate:rss && vite build",
+		"build:deploy": "npm run build && node scripts/deploy.js",
+		"deploy": "node scripts/deploy.js",
 		"preview": "vite preview",
 		"prepare": "svelte-kit sync || echo ''",
 		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
